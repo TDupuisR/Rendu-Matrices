@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}</ProjectGuid>
+    <ProjectTypeGuids>{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Matrices_TestUnitaires</RootNamespace>
+    <AssemblyName>Matrices_TestUnitaires</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="nunit.framework, Version=3.5.0.0, Culture=neutral, PublicKeyToken=2638cd05610744eb">
+      <HintPath>..\packages\NUnit.3.5.0\lib\net45\nunit.framework.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MatrixElementaryOperations.cs" />
+    <Compile Include="MatrixExceptions.cs" />
+    <Compile Include="MatrixFloat.cs" />
+    <Compile Include="MatrixInt.cs" />
+    <Compile Include="MatrixRowReductionAlgorithm.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Quaternion.cs" />
+    <Compile Include="TestUnit\Tests01_NewMatrices.cs" />
+    <Compile Include="TestUnit\Tests02_CopyAndModifyMatrices.cs" />
+    <Compile Include="TestUnit\Tests03_IdentityMatrices.cs" />
+    <Compile Include="TestUnit\Tests04_ScalarMultiplication.cs" />
+    <Compile Include="TestUnit\Tests05_MatricesAddAndSubtract.cs" />
+    <Compile Include="TestUnit\Tests06_MatricesMultiplication.cs" />
+    <Compile Include="TestUnit\Tests07_TransposeMatrices.cs" />
+    <Compile Include="TestUnit\Tests08_ElementaryOperations.cs" />
+    <Compile Include="TestUnit\Tests09_AugmentedMatricesAndSplit.cs" />
+    <Compile Include="TestUnit\Tests10_RowReduction.cs" />
+    <Compile Include="TestUnit\Tests11_InvertMatricesUsingRowReduction.cs" />
+    <Compile Include="TestUnit\Tests12_SubMatrices.cs" />
+    <Compile Include="TestUnit\Tests13_Determinants.cs" />
+    <Compile Include="TestUnit\Tests14_AdjugateMatrices.cs" />
+    <Compile Include="TestUnit\Tests15_InvertMatricesUsingDeterminant.cs" />
+    <Compile Include="TestUnit\Tests16_TransformationMatrices.cs" />
+    <Compile Include="TestUnit\Tests17_TransformLocalPosition.cs" />
+    <Compile Include="TestUnit\Tests18_TransformLocalRotations.cs" />
+    <Compile Include="TestUnit\Tests19_TransformLocalScale.cs" />
+    <Compile Include="TestUnit\Tests20_TransformLocalEverything.cs" />
+    <Compile Include="TestUnit\Tests21_TransformSetParentAndCheckWorldPosition.cs" />
+    <Compile Include="TestUnit\Tests22_TransformChangeWorldPosition.cs" />
+    <Compile Include="TestUnit\Tests23_NewQuaternions.cs" />
+    <Compile Include="TestUnit\Tests24_QuaternionsAngleAxis.cs" />
+    <Compile Include="TestUnit\Tests25_QuaternionsMultiplication.cs" />
+    <Compile Include="TestUnit\Tests26_QuaternionsPointRotation.cs" />
+    <Compile Include="TestUnit\Tests27_QuaternionsMatrix.cs" />
+    <Compile Include="TestUnit\Tests28_QuaternionsEulerConversions.cs" />
+    <Compile Include="TestUnit\Tests29_TransformGetLocalRotationAsQuaternion.cs" />
+    <Compile Include="TestUnit\Tests30_TransformSetLocalRotationAsQuaternion.cs" />
+    <Compile Include="Transform.cs" />
+    <Compile Include="Vector3.cs" />
+    <Compile Include="Vector4.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+         Other similar extension points exist, see Microsoft.Common.targets.
+    <Target Name="BeforeBuild">
+    </Target>
+    <Target Name="AfterBuild">
+    </Target>
+    -->
+</Project>

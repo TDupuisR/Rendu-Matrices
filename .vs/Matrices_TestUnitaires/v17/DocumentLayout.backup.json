@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\transform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\transform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\vector4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\vector4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests29_transformgetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests29_transformgetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests30_transformsetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests30_transformsetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\quaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\quaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests28_quaternionseulerconversions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests28_quaternionseulerconversions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests27_quaternionsmatrix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests27_quaternionsmatrix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests26_quaternionspointrotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests26_quaternionspointrotation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests25_quaternionsmultiplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests25_quaternionsmultiplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests24_quaternionsangleaxis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests24_quaternionsangleaxis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests23_newquaternions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests23_newquaternions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests16_transformationmatrices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests16_transformationmatrices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests18_transformlocalrotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests18_transformlocalrotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests17_transformlocalposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests17_transformlocalposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests19_transformlocalscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests19_transformlocalscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests20_transformlocaleverything.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests20_transformlocaleverything.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests21_transformsetparentandcheckworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests21_transformsetparentandcheckworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests22_transformchangeworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests22_transformchangeworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\matrixfloat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\matrixfloat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\matrixint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\matrixint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests15_invertmatricesusingdeterminant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests15_invertmatricesusingdeterminant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\matrixrowreductionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\matrixrowreductionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\matrixexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\matrixexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\matrixelementaryoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\matrixelementaryoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|d:\\documents\\iim\\taff\\a4 s7\\matrices\\matrices_testunitaires\\matrices_testunitaires\\testunit\\tests14_adjugatematrices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests14_adjugatematrices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tests30_TransformSetLocalRotationAsQuaternion.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:12:05.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:12:04.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Quaternion.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Quaternion.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Quaternion.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Quaternion.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Quaternion.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAuwC4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:53:05.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tests28_QuaternionsEulerConversions.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:51:56.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tests27_QuaternionsMatrix.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:51:47.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tests26_QuaternionsPointRotation.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:51:37.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tests25_QuaternionsMultiplication.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:51:26.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Tests24_QuaternionsAngleAxis.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:49:20.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Tests23_NewQuaternions.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:48:27.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Tests22_TransformChangeWorldPosition.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests22_TransformChangeWorldPosition.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests22_TransformChangeWorldPosition.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests22_TransformChangeWorldPosition.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests22_TransformChangeWorldPosition.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:38:22.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:38:08.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Tests20_TransformLocalEverything.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAACcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:36:45.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Tests19_TransformLocalScale.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwCYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:33:34.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tests18_TransformLocalRotations.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:30:41.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Tests17_TransformLocalPosition.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:27:27.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Tests16_TransformationMatrices.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:25:58.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vector4.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Vector4.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Vector4.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Vector4.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Vector4.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:22:53.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MatrixElementaryOperations.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixElementaryOperations.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\MatrixElementaryOperations.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixElementaryOperations.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\MatrixElementaryOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:14:21.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Tests15_InvertMatricesUsingDeterminant.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests15_InvertMatricesUsingDeterminant.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests15_InvertMatricesUsingDeterminant.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests15_InvertMatricesUsingDeterminant.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests15_InvertMatricesUsingDeterminant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:22:11.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Tests14_AdjugateMatrices.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests14_AdjugateMatrices.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests14_AdjugateMatrices.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\TestUnit\\Tests14_AdjugateMatrices.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests14_AdjugateMatrices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:28:06.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Vector3.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Vector3.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Vector3.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Vector3.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Vector3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:34.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Transform.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Transform.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Transform.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\Transform.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Transform.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:33.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MatrixRowReductionAlgorithm.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixRowReductionAlgorithm.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\MatrixRowReductionAlgorithm.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixRowReductionAlgorithm.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\MatrixRowReductionAlgorithm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:33.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MatrixInt.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixInt.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\MatrixInt.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixInt.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\MatrixInt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:32.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MatrixFloat.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixFloat.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\MatrixFloat.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixFloat.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\MatrixFloat.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAYwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:31.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MatrixExceptions.cs",
+              "DocumentMoniker": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixExceptions.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\MatrixExceptions.cs",
+              "ToolTip": "D:\\Documents\\IIM\\taff\\A4 S7\\Matrices\\Matrices_TestUnitaires\\Matrices_TestUnitaires\\MatrixExceptions.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\MatrixExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:24.052Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

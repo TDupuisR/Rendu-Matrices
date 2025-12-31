@@ -1,0 +1,10 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=3aceb9fe_002D8eb0_002D4658_002D8683_002D0b53d9050c95/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="All tests from Solution" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Solution /&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=9b1cf831_002Dc476_002D40c1_002Dba70_002D5c31f27aa1fa/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from Tests06_MatricesMultiplication.cs #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;7C4F86E6-1C40-424D-AC86-5CDA859F1E29/d:TestUnit/f:Tests06_MatricesMultiplication.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b00eb577_002D42d6_002D40c3_002Da0b4_002D10b169fc82f6/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from Tests06_MatricesMultiplication.cs" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;ProjectFile&gt;7C4F86E6-1C40-424D-AC86-5CDA859F1E29/d:TestUnit/f:Tests06_MatricesMultiplication.cs&lt;/ProjectFile&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

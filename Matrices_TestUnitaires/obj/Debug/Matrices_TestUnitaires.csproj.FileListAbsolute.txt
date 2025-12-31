@@ -1,0 +1,9 @@
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\obj\Debug\Matrices_TestUnitaires.csproj.AssemblyReference.cache
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\obj\Debug\Matrices_TestUnitaires.csproj.CoreCompileInputs.cache
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\bin\Debug\Matrices_TestUnitaires.dll
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\bin\Debug\Matrices_TestUnitaires.pdb
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\bin\Debug\nunit.framework.dll
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\bin\Debug\nunit.framework.xml
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\obj\Debug\Matrices.64F408E1.Up2Date
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\obj\Debug\Matrices_TestUnitaires.dll
+D:\Documents\IIM\taff\A4 S7\Matrices\Matrices_TestUnitaires\Matrices_TestUnitaires\obj\Debug\Matrices_TestUnitaires.pdb
