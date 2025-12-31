@@ -138,8 +138,7 @@ public class Transform
     {
         get
         {
-            // Rotation order: X * Y * Z
-            return LocalRotationXMatrix * LocalRotationYMatrix * LocalRotationZMatrix;
+            return LocalRotationYMatrix * LocalRotationXMatrix * LocalRotationZMatrix;
         }
     }
 
