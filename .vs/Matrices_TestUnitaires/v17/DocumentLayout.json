@@ -11,20 +11,32 @@
       "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\vector4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests29_transformgetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests29_transformgetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests30_transformsetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests30_transformsetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests21_transformsetparentandcheckworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests21_transformsetparentandcheckworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests18_transformlocalrotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests18_transformlocalrotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\quaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\quaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\vector3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests19_transformlocalscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests19_transformlocalscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests29_transformgetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests29_transformgetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests30_transformsetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests30_transformsetlocalrotationasquaternion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests28_quaternionseulerconversions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,24 +67,12 @@
       "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests16_transformationmatrices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests18_transformlocalrotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests18_transformlocalrotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests17_transformlocalposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests17_transformlocalposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests19_transformlocalscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests19_transformlocalscale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests20_transformlocaleverything.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests20_transformlocaleverything.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests21_transformsetparentandcheckworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|solutionrelative:matrices_testunitaires\\testunit\\tests21_transformsetparentandcheckworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C4F86E6-1C40-424D-AC86-5CDA859F1E29}|Matrices_TestUnitaires\\Matrices_TestUnitaires.csproj|C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\matrices_testunitaires\\testunit\\tests22_transformchangeworldposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -114,11 +114,115 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 21,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:12:04.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Transform.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Transform.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Transform.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Transform.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Transform.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:33.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tests19_TransformLocalScale.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:33:34.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Quaternion.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Quaternion.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Quaternion.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Quaternion.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Quaternion.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:53:05.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tests18_TransformLocalRotations.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAuwJMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:30:41.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwF4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:38:08.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vector3.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector3.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Vector3.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector3.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Vector3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:27:34.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vector4.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector4.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Vector4.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector4.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\Vector4.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwvzEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:22:53.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Tests30_TransformSetLocalRotationAsQuaternion.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
@@ -126,47 +230,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests30_TransformSetLocalRotationAsQuaternion.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T14:12:05.431Z"
+              "WhenOpened": "2025-12-31T14:12:05.431Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Tests29_TransformGetLocalRotationAsQuaternion.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests29_TransformGetLocalRotationAsQuaternion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T14:12:04.109Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Quaternion.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Quaternion.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Quaternion.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Quaternion.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\Quaternion.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAuwC4AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:53:05.499Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Tests28_QuaternionsEulerConversions.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAcwEgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:51:56.365Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Tests27_QuaternionsMatrix.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
@@ -174,11 +243,25 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests27_QuaternionsMatrix.cs",
               "ViewState": "AgIAAG0AAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:51:47.314Z"
+              "WhenOpened": "2025-12-31T13:51:47.314Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
+              "Title": "Tests28_QuaternionsEulerConversions.cs",
+              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests28_QuaternionsEulerConversions.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:51:56.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Tests26_QuaternionsPointRotation.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
@@ -186,11 +269,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests26_QuaternionsPointRotation.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAYwCkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:51:37.914Z"
+              "WhenOpened": "2025-12-31T13:51:37.914Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "Tests25_QuaternionsMultiplication.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
@@ -198,11 +282,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests25_QuaternionsMultiplication.cs",
               "ViewState": "AgIAAF8AAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:51:26.692Z"
+              "WhenOpened": "2025-12-31T13:51:26.692Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "Tests24_QuaternionsAngleAxis.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
@@ -210,11 +295,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests24_QuaternionsAngleAxis.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAkwEsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:49:20.834Z"
+              "WhenOpened": "2025-12-31T13:49:20.834Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "Tests23_NewQuaternions.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
@@ -222,7 +308,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests23_NewQuaternions.cs",
               "ViewState": "AgIAACkAAAAAAAAAAAAgwC4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:48:27.683Z"
+              "WhenOpened": "2025-12-31T13:48:27.683Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -234,23 +321,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests22_TransformChangeWorldPosition.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAmwHEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:38:22.145Z"
+              "WhenOpened": "2025-12-31T13:38:22.145Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "Tests21_TransformSetParentAndCheckWorldPosition.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests21_TransformSetParentAndCheckWorldPosition.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAQwBEAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:38:08.987Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "Tests20_TransformLocalEverything.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
@@ -258,35 +334,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests20_TransformLocalEverything.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAAACcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:36:45.826Z"
+              "WhenOpened": "2025-12-31T13:36:45.826Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Tests19_TransformLocalScale.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests19_TransformLocalScale.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAYwCYAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:33:34.003Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Tests18_TransformLocalRotations.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests18_TransformLocalRotations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:30:41.813Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "Tests17_TransformLocalPosition.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
@@ -294,11 +347,12 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests17_TransformLocalPosition.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAQwAwAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:27:27.018Z"
+              "WhenOpened": "2025-12-31T13:27:27.018Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "Tests16_TransformationMatrices.cs",
               "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
               "RelativeDocumentMoniker": "Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
@@ -306,19 +360,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests16_TransformationMatrices.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:25:58.136Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Vector4.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector4.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Vector4.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector4.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\Vector4.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAwwEgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:22:53.574Z"
+              "WhenOpened": "2025-12-31T13:25:58.136Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -330,7 +373,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\MatrixElementaryOperations.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T13:14:21.631Z"
+              "WhenOpened": "2025-12-31T13:14:21.631Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -342,7 +386,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests15_InvertMatricesUsingDeterminant.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T12:22:11.17Z"
+              "WhenOpened": "2025-12-31T12:22:11.17Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -354,31 +399,7 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\TestUnit\\Tests14_AdjugateMatrices.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:28:06.927Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Vector3.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector3.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Vector3.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Vector3.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\Vector3.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:27:34.272Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Transform.cs",
-              "DocumentMoniker": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Transform.cs",
-              "RelativeDocumentMoniker": "Matrices_TestUnitaires\\Transform.cs",
-              "ToolTip": "C:\\Users\\Titouan\\Documents\\Rendu-Matrices\\Matrices_TestUnitaires\\Transform.cs",
-              "RelativeToolTip": "Matrices_TestUnitaires\\Transform.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAswEcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:27:33.772Z",
+              "WhenOpened": "2025-12-31T11:28:06.927Z",
               "EditorCaption": ""
             },
             {
@@ -391,7 +412,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\MatrixRowReductionAlgorithm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:27:33.272Z"
+              "WhenOpened": "2025-12-31T11:27:33.272Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -403,7 +425,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\MatrixInt.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:27:32.694Z"
+              "WhenOpened": "2025-12-31T11:27:32.694Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -415,7 +438,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\MatrixFloat.cs",
               "ViewState": "AgIAAG0AAAAAAAAAAAAYwFIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:27:31.777Z"
+              "WhenOpened": "2025-12-31T11:27:31.777Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -427,7 +451,8 @@
               "RelativeToolTip": "Matrices_TestUnitaires\\MatrixExceptions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-31T11:27:24.052Z"
+              "WhenOpened": "2025-12-31T11:27:24.052Z",
+              "EditorCaption": ""
             }
           ]
         }
